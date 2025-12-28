@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Quizzy FCM Token Tester</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+        :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+        body { margin: 0; padding: 2rem; display: grid; gap: 1.5rem; }
+        label { display: block; margin-bottom: 0.5rem; font-weight: 600; }
+        textarea { width: 100%; min-height: 8rem; }
+        input[type="text"] { width: 100%; padding: 0.5rem; }
+        button { padding: 0.75rem 1.25rem; font-size: 1rem; cursor: pointer; }
+        pre { background: #1113; padding: 1rem; border-radius: 0.5rem; overflow-x: auto; }
+        .status { font-weight: 600; }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Quizzy Firebase Cloud Messaging Token</h1>
+        <p>
+            1. Fill in the Firebase config and web push certificate key (VAPID key).<br />
+            2. Click <strong>Initialise</strong> and accept the notification permission prompt.<br />
+            3. Click <strong>Get device token</strong> to retrieve a token you can POST to your backend.
+        </p>
+
+        <section>
+            <label for="config-input">Firebase config JSON (copy from Firebase console &gt; Project settings &gt; General)</label>
+            <textarea id="config-input" placeholder='{ "apiKey": "...", "authDomain": "...", ... }'></textarea>
+        </section>
+
+        <section>
+            <label for="vapid-input">Web push certificate key (VAPID key: Firebase console &gt; Project settings &gt; Cloud Messaging)</label>
+            <input id="vapid-input" type="text" placeholder="BEx...YourVapidKey..." />
+        </section>
+
+        <section>
+            <button id="init-btn">Initialise</button>
+            <button id="token-btn" disabled>Get device token</button>
+            <p class="status" id="status">Status: Idle</p>
+        </section>
+
+        <section>
+            <label>Device token</label>
+            <pre id="token-output">—</pre>
+        </section>
+
+        <section>
+            <label>Logs</label>
+            <pre id="log-output"></pre>
+        </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+</body>
+</html>

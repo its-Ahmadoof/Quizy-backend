@@ -1,0 +1,120 @@
+﻿# Log file initialized
+2025-12-21T21:14:49.2274476+00:00	Incoming GET /api/Logs/download
+2025-12-21T21:14:49.3916543+00:00	Response 200 for GET /api/Logs/download in 190ms
+2025-12-21T21:36:17.0902179+00:00	Incoming GET /api/Logs/download
+2025-12-21T21:36:17.2189234+00:00	Response 200 for GET /api/Logs/download in 134ms
+2025-12-21T21:46:56.0862695+00:00	Incoming GET /api/Logs/download
+2025-12-21T21:46:56.2889271+00:00	Response 200 for GET /api/Logs/download in 212ms
+2025-12-23T14:12:01.7757207+00:00	Incoming GET /api/Students
+2025-12-23T14:13:41.1630503+00:00	Incoming GET /api/Students
+2025-12-23T14:14:09.4959759+00:00	Incoming GET /api/Students
+2025-12-23T14:15:13.2451345+00:00	Incoming GET /api/Students
+2025-12-24T10:24:53.5347514+00:00	Incoming GET /api/Students
+2025-12-24T10:26:06.8460746+00:00	Incoming GET /api/Subjects?Page=1&PerPage=10
+2025-12-24T10:32:06.0900424+00:00	Incoming GET /api/Subjects?Page=1&PerPage=2
+2025-12-24T10:39:35.5741825+00:00	Incoming GET /api/Students?Page=1&PerPage=2
+2025-12-24T10:39:58.8190862+00:00	Response 200 for GET /api/Students in 23242ms
+2025-12-24T22:00:57.1045396+00:00	Incoming GET /api/Classes
+2025-12-24T22:01:10.9581161+00:00	Response 200 for GET /api/Classes in 13860ms	
+2025-12-24T22:01:33.6314875+00:00	Incoming POST /api/Subjects
+2025-12-24T22:02:33.5541822+00:00	Incoming POST /api/Subjects
+2025-12-24T22:06:40.1633806+00:00	Incoming POST /api/Subjects
+2025-12-24T22:06:53.6028845+00:00	Response 200 for POST /api/Subjects in 13453ms
+2025-12-24T22:43:24.2587294+00:00	Incoming GET /api/Teachers
+2025-12-24T22:43:41.0692032+00:00	Response 200 for GET /api/Teachers in 16816ms
+2025-12-26T09:06:40.3495096+00:00	Incoming GET /api/Subjects
+2025-12-26T09:06:49.9598562+00:00	Response 200 for GET /api/Subjects in 9617ms
+2025-12-26T09:08:01.4218432+00:00	Incoming PUT /api/Subjects/30369604-48cc-4607-2d30-08de4338bd9b
+2025-12-26T09:08:03.0456266+00:00	Response 200 for PUT /api/Subjects/30369604-48cc-4607-2d30-08de4338bd9b in 1623ms
+2025-12-26T09:08:07.4441723+00:00	Incoming GET /api/Subjects
+2025-12-26T09:08:07.7510861+00:00	Response 200 for GET /api/Subjects in 307ms
+2025-12-26T09:08:14.2718752+00:00	Incoming GET /api/Subjects?Page=1&PerPage=2
+2025-12-26T09:08:14.6827719+00:00	Response 200 for GET /api/Subjects in 410ms
+2025-12-26T09:08:16.9779984+00:00	Incoming GET /api/Subjects?Page=1&PerPage=2
+2025-12-26T09:08:17.2093630+00:00	Response 200 for GET /api/Subjects in 231ms
+2025-12-26T09:08:38.9562173+00:00	Incoming GET /api/Lessons/Brief
+2025-12-26T09:08:39.6342545+00:00	Response 200 for GET /api/Lessons/Brief in 688ms
+2025-12-26T09:09:12.8606234+00:00	Incoming PUT /api/Lessons/43a3f460-886d-4ded-27a4-08de43dc7426
+2025-12-26T09:09:13.6732893+00:00	Response 200 for PUT /api/Lessons/43a3f460-886d-4ded-27a4-08de43dc7426 in 812ms
+2025-12-26T09:09:19.3940048+00:00	Incoming GET /api/Lessons/Brief
+2025-12-26T09:09:19.4549140+00:00	Response 200 for GET /api/Lessons/Brief in 59ms
+2025-12-26T09:09:22.7781171+00:00	Incoming GET /api/Lessons/Brief
+2025-12-26T09:09:22.7841378+00:00	Response 200 for GET /api/Lessons/Brief in 6ms
+2025-12-26T09:09:23.3260671+00:00	Incoming GET /api/Lessons/Brief
+2025-12-26T09:09:23.3773767+00:00	Response 200 for GET /api/Lessons/Brief in 51ms
+2025-12-26T09:09:23.5066347+00:00	Incoming GET /api/Lessons/Brief
+2025-12-26T09:09:23.5182554+00:00	Response 200 for GET /api/Lessons/Brief in 11ms
+2025-12-26T09:09:23.7633969+00:00	Incoming GET /api/Lessons/Brief
+2025-12-26T09:09:23.7788136+00:00	Response 200 for GET /api/Lessons/Brief in 15ms
+2025-12-26T09:09:24.0370696+00:00	Incoming GET /api/Lessons/Brief
+2025-12-26T09:09:24.0703246+00:00	Response 200 for GET /api/Lessons/Brief in 33ms
+2025-12-26T09:09:24.3428952+00:00	Incoming GET /api/Lessons/Brief
+2025-12-26T09:09:24.3553556+00:00	Response 200 for GET /api/Lessons/Brief in 12ms
+2025-12-26T09:09:24.5889701+00:00	Incoming GET /api/Lessons/Brief
+2025-12-26T09:09:24.6030356+00:00	Response 200 for GET /api/Lessons/Brief in 14ms
+2025-12-26T09:09:24.8349736+00:00	Incoming GET /api/Lessons/Brief
+2025-12-26T09:09:24.8477957+00:00	Response 200 for GET /api/Lessons/Brief in 12ms
+2025-12-26T09:09:25.0885006+00:00	Incoming GET /api/Lessons/Brief
+2025-12-26T09:09:25.1054161+00:00	Response 200 for GET /api/Lessons/Brief in 16ms
+2025-12-26T09:09:25.2904596+00:00	Incoming GET /api/Lessons/Brief
+2025-12-26T09:09:25.3037206+00:00	Response 200 for GET /api/Lessons/Brief in 13ms
+2025-12-26T09:09:25.5079501+00:00	Incoming GET /api/Lessons/Brief
+2025-12-26T09:09:25.5186559+00:00	Response 200 for GET /api/Lessons/Brief in 10ms
+2025-12-26T09:09:25.8448639+00:00	Incoming GET /api/Lessons/Brief
+2025-12-26T09:09:25.8608174+00:00	Response 200 for GET /api/Lessons/Brief in 15ms
+2025-12-26T09:09:26.1291804+00:00	Incoming GET /api/Lessons/Brief
+2025-12-26T09:09:26.1497999+00:00	Response 200 for GET /api/Lessons/Brief in 20ms
+2025-12-26T09:09:26.3494630+00:00	Incoming GET /api/Lessons/Brief
+2025-12-26T09:09:26.3633136+00:00	Response 200 for GET /api/Lessons/Brief in 13ms
+2025-12-26T09:09:26.5603199+00:00	Incoming GET /api/Lessons/Brief
+2025-12-26T09:09:26.5831956+00:00	Response 200 for GET /api/Lessons/Brief in 22ms
+2025-12-26T09:09:32.6290893+00:00	Incoming GET /api/Lessons/Brief
+2025-12-26T09:09:32.6511266+00:00	Response 200 for GET /api/Lessons/Brief in 22ms
+2025-12-26T09:09:38.8206580+00:00	Incoming GET /api/Lessons?Page=1&PerPage=2
+2025-12-26T09:09:39.2783424+00:00	Response 200 for GET /api/Lessons in 457ms
+2025-12-27T19:21:17.3482564+00:00	Incoming POST /api/Auth/register
+2025-12-27T19:22:10.0469370+00:00	Incoming POST /api/Auth/register
+2025-12-27T19:22:26.8377875+00:00	Incoming POST /api/Auth/register
+2025-12-27T19:22:39.7377994+00:00	Incoming POST /api/Auth/register
+2025-12-27T19:25:35.3109144+00:00	Incoming POST /api/Auth/register
+2025-12-27T19:25:47.4616320+00:00	Response 200 for POST /api/Auth/register in 12155ms
+2025-12-27T19:36:55.1251029+00:00	Incoming GET /api/Quizes?Page=1&PerPage=123&studentId=afad3fb8-9706-4373-b623-b3b0df514ede
+2025-12-27T19:37:22.0231132+00:00	Incoming GET /api/Quizes?Page=1&PerPage=123&studentId=afad3fb8-9706-4373-b623-b3b0df514ede
+2025-12-27T19:37:54.0420121+00:00	Incoming GET /api/Quizes?Page=1&PerPage=123&studentId=afad3fb8-9706-4373-b623-b3b0df514ede
+2025-12-27T19:39:08.2175892+00:00	Incoming GET /api/Quizes/afad3fb8-9706-4373-b623-b3b0df514ede
+2025-12-27T19:39:18.8850604+00:00	Incoming GET /api/Quizes/afad3fb8-9706-4373-b623-b3b0df514ede
+2025-12-27T19:39:23.9827104+00:00	Incoming GET /api/Quizes/afad3fb8-9706-4373-b623-b3b0df514ede
+2025-12-27T19:39:30.7972867+00:00	Incoming GET /api/Quizes?Page=1&PerPage=12&studentId=afad3fb8-9706-4373-b623-b3b0df514ede
+2025-12-27T19:44:20.9839436+00:00	Incoming GET /api/Qestions?Page=1&PerPage=12
+2025-12-27T19:44:31.8439594+00:00	Response 200 for GET /api/Qestions in 10865ms
+2025-12-27T19:45:26.8307835+00:00	Incoming GET /api/Qestions/fad52516-c65d-4750-8153-0bf34fc8e6a8
+2025-12-27T19:45:27.6459625+00:00	Response 200 for GET /api/Qestions/fad52516-c65d-4750-8153-0bf34fc8e6a8 in 815ms
+2025-12-27T20:00:37.5880397+00:00	Incoming GET /api/Classes?Page=1&PerPage=23
+2025-12-27T20:00:45.1368477+00:00	Response 200 for GET /api/Classes in 7558ms
+2025-12-27T20:00:51.2901002+00:00	Incoming GET /api/Classes?Page=1&PerPage=10
+2025-12-27T20:00:51.5363077+00:00	Response 200 for GET /api/Classes in 246ms
+2025-12-27T20:01:19.5539169+00:00	Incoming GET /api/Classes?Page=1&PerPage=10
+2025-12-27T20:01:29.9686897+00:00	Response 200 for GET /api/Classes in 10413ms
+2025-12-27T20:02:59.2319886+00:00	Incoming POST /api/Subjects
+2025-12-27T20:03:08.4168534+00:00	Response 200 for POST /api/Subjects in 9184ms
+2025-12-27T20:03:37.0814604+00:00	Incoming GET /api/Subjects/Brief
+2025-12-27T20:03:37.5179401+00:00	Response 200 for GET /api/Subjects/Brief in 433ms
+2025-12-27T20:05:01.1591063+00:00	Incoming POST /api/Units
+2025-12-27T20:05:01.6247345+00:00	Response 200 for POST /api/Units in 468ms
+2025-12-27T20:07:06.5860068+00:00	Incoming POST /api/Lessons
+2025-12-27T20:07:07.0973959+00:00	Response 200 for POST /api/Lessons in 512ms
+2025-12-27T20:11:53.5930126+00:00	Incoming POST /api/Teachers
+2025-12-27T20:11:56.1268854+00:00	Response 200 for POST /api/Teachers in 2544ms
+2025-12-28T04:24:37.2204160+00:00	Incoming POST /api/Auth/register
+2025-12-28T04:24:48.9731304+00:00	Response 200 for POST /api/Auth/register in 11761ms
+2025-12-28T04:26:37.9219132+00:00	Incoming POST /api/Users
+2025-12-28T04:26:39.7447427+00:00	Response 200 for POST /api/Users in 1824ms
+2025-12-28T04:27:22.2047732+00:00	Incoming POST /api/Auth/login
+2025-12-28T04:27:49.4837484+00:00	Incoming POST /api/Auth/login
+2025-12-28T04:28:32.7452691+00:00	Incoming POST /api/Auth/login
+2025-12-28T04:28:57.7656055+00:00	Incoming POST /api/Auth/login
+2025-12-28T04:35:22.8033990+00:00	Incoming POST /api/Users
+2025-12-28T04:35:42.3310779+00:00	Incoming POST /api/Users
+2025-12-28T04:35:49.3501617+00:00	Response 200 for POST /api/Users in 7019ms
+2025-12-28T04:36:19.9035636+00:00	Incoming POST /api/Auth/login
+2025-12-28T04:36:35.4626266+00:00	Response 200 for POST /api/Auth/login in 15561ms
